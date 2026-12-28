@@ -5,9 +5,9 @@
 <h1 align="center">Olá, eu sou o André Nogueira!</h1>
 
 <p align="center">
-  <b>Desenvolvedor backend</b> e engenheiro de computação em formação.<br>
-  Trabalho com automação, pipelines de dados e web scraping.<br>
-  📍 Guarulhos, SP · Infocar Tecnologia
+  <img src="./assets/sobre-quem.svg" width="272" alt="Quem sou: desenvolvedor backend e engenheiro de computação em formação">
+  <img src="./assets/sobre-foco.svg" width="272" alt="Foco: automação, pipelines de dados e web scraping">
+  <img src="./assets/sobre-onde.svg" width="272" alt="Onde: Infocar Tecnologia, Guarulhos, SP, Brasil">
 </p>
 
 <h2><img src="./assets/titulo-projetos.svg" height="24" alt="Projetos"></h2>
